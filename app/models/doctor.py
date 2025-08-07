@@ -1,6 +1,7 @@
 from sqlalchemy import String , Integer , ForeignKey , Column
 from app.database.db import Base
 from sqlalchemy.orm import relationship
+
 from app.models.associations import doctors_clinics , doctors_patients
 class Doctor(Base):
     __tablename__ = "doctors"
