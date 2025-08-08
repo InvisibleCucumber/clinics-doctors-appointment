@@ -7,7 +7,6 @@ class AppointmentBase(BaseModel):
 
 class AppointmentCreate(AppointmentBase):
     id : int
-    user_id : int
     doctor_id : int
     clinic_id : int
     patient_id : int

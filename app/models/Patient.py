@@ -15,7 +15,7 @@ class Patient(Base):
     user_id = Column(Integer , ForeignKey("users.id"))
 
 
-    apointments = relationship("Apointment", back_populates="patient") # One to many
+    appointments = relationship("Appointment", back_populates="patient") # One to many
     doctors = relationship("Doctor" , secondary=doctors_patients , back_populates="patients") # many to many
     clinics = relationship("Clinic" , secondary=clinics_patients , back_populates="patients") # many to many
 

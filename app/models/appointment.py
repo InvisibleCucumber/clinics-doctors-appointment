@@ -2,7 +2,7 @@ from sqlalchemy import String , Integer , ForeignKey , Column , DateTime
 from app.database.db import Base
 from sqlalchemy.orm import relationship
 
-class Apointment(Base):
+class Appointment(Base):
     __tablename__ = "apointments"
 
     id = Column(Integer , primary_key=True , index=True)
@@ -16,9 +16,9 @@ class Apointment(Base):
     patinet_id = Column(Integer , ForeignKey("patients.id"))
 
     # در ریلیشن شیپ  هم نیازی به ایمپورت ناریم فقط اسم رو به صورت رشته میاریم
-    doctors = relationship("Doctor", back_populates="apointments")
-    clinic = relationship("Clinic", back_populates="apointments")
-    patient = relationship("Patient", back_populates="apointments")
+    doctors = relationship("Doctor", back_populates="appointments")
+    clinic = relationship("Clinic", back_populates="appointments")
+    patient = relationship("Patient", back_populates="appointments")
 
 
 # فارن کی و جداول میانی نوشته شود

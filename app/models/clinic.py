@@ -13,7 +13,7 @@ class Clinic(Base):
     user_id = Column(Integer , ForeignKey("users.id"))
 
 
-    apointments = relationship("Apointment", back_populates="clinic")
+    appointments = relationship("Appointment", back_populates="clinic")
     doctors = relationship("Doctor" , secondary=doctors_clinics , back_populates="clinics") # many to many
     patients = relationship("Patient" , secondary=clinics_patients , back_populates="clinics") # many to many
 
